@@ -1,0 +1,156 @@
+{
+  "status": "frozen",
+  "development_sha256": "0d13bd1ba569f85299a78b47e592ebd0aa682a212881548fd40e2712e99fc286",
+  "external_registration": "separate manifest snapshot before external capture",
+  "development_manifest_sha256": "547b41bb267f5a6556b0ff4131119748db179f0c334644f69825a2c4d49a04f9",
+  "pilot_manifest_sha256": "2b27fcd5ed446201ab4ab71d204dcc2cded742bce88a108a1d63a447f7eabcdc",
+  "bundle_sha256": "43b9c9c58a5a60a31eb95f32dfe9bbfec72f56bb3cadad12147f7f573ceca83b",
+  "development_families": {
+    "B01": 8,
+    "B02": 8,
+    "B03": 8,
+    "B04": 8,
+    "B05": 8,
+    "B06": 8,
+    "B07": 8,
+    "B08": 8,
+    "F01": 8,
+    "F02": 8,
+    "F03": 8,
+    "F04": 8,
+    "F05": 8,
+    "F06": 8,
+    "F07": 8,
+    "F08": 8
+  },
+  "browser_version": "158.0.8127.37",
+  "python": "3.14.6",
+  "scikit_learn": "1.9.0",
+  "settings": {
+    "D0": {
+      "columns": [
+        "readback_method",
+        "text_present",
+        "text_has_10_distinct_characters",
+        "text_uses_2plus_colors",
+        "log_extracted_area",
+        "tiny_canvas_or_region",
+        "lossy_output",
+        "save_or_restore_present"
+      ],
+      "c": 0.01,
+      "window_ms": 500,
+      "threshold": 0.5
+    },
+    "D": {
+      "columns": [
+        "readback_method",
+        "repeated_same_canvas_readback",
+        "log_extracted_area",
+        "tiny_canvas_or_region",
+        "lossy_output",
+        "hidden_or_off_dom",
+        "text_present",
+        "text_has_10_distinct_characters",
+        "text_uses_2plus_colors",
+        "save_or_restore_present",
+        "recent_interaction_before_readback"
+      ],
+      "c": 0.01,
+      "window_ms": 500,
+      "threshold": 0.5
+    },
+    "D_minus_interaction": {
+      "columns": [
+        "readback_method",
+        "repeated_same_canvas_readback",
+        "log_extracted_area",
+        "tiny_canvas_or_region",
+        "lossy_output",
+        "hidden_or_off_dom",
+        "text_present",
+        "text_has_10_distinct_characters",
+        "text_uses_2plus_colors",
+        "save_or_restore_present"
+      ],
+      "c": 0.01,
+      "window_ms": 500,
+      "threshold": 0.5
+    },
+    "D_plus_timing": {
+      "columns": [
+        "readback_method",
+        "repeated_same_canvas_readback",
+        "log_extracted_area",
+        "tiny_canvas_or_region",
+        "lossy_output",
+        "hidden_or_off_dom",
+        "text_present",
+        "text_has_10_distinct_characters",
+        "text_uses_2plus_colors",
+        "save_or_restore_present",
+        "recent_interaction_before_readback",
+        "log_time_to_first_readback"
+      ],
+      "c": 0.01,
+      "window_ms": 500,
+      "threshold": 0.35
+    },
+    "D_minus_drawing": {
+      "columns": [
+        "readback_method",
+        "repeated_same_canvas_readback",
+        "log_extracted_area",
+        "tiny_canvas_or_region",
+        "lossy_output",
+        "hidden_or_off_dom",
+        "save_or_restore_present",
+        "recent_interaction_before_readback"
+      ],
+      "c": 0.01,
+      "window_ms": 500,
+      "threshold": 0.5
+    },
+    "D_minus_geometry": {
+      "columns": [
+        "readback_method",
+        "repeated_same_canvas_readback",
+        "text_present",
+        "text_has_10_distinct_characters",
+        "text_uses_2plus_colors",
+        "save_or_restore_present",
+        "recent_interaction_before_readback"
+      ],
+      "c": 0.01,
+      "window_ms": 500,
+      "threshold": 0.35
+    }
+  },
+  "files": {
+    "crawl/targets.json": "7a2bb5dd55c9f187acfff3b65385ea0eae2370a314c4586af938098567bc4119",
+    "FROZEN_EXPERIMENT.md": "ee1a9ce71f1f01e2de09969bfffd2911f22e2b04610589b5527bb5cadcbb5552",
+    "metadata/families.json": "8cad7d77765d62727380dc5aa3682f2067b8a8f0c1d463b9758924dca29e253a",
+    "metadata/variants.json": "0d6fa6f6d6228d252cb8c9fe6cb6008caff707a1d8dcb270b6bca0ae01398b6b",
+    "requirements.txt": "8c22ea79d49d5bafaccf52cdb32d2dbd3f288670b64a173c0ab025b6b839db2d",
+    "scenarios/controlled.js": "760d65e8165b47f609d9a678788e07599f1f7e0178ac6fccc742970900e549d6",
+    "src/detectors/logistic.py": "7f522dcba0b6b6c2cfbf0fc0c493a65c093be7775e502d9422909feb4b1ad6be",
+    "src/detectors/rules.py": "1d88a0e7abcfd912f0d336fca9680ea3252290c6422c031c052b279d67d21294",
+    "src/evaluation/crawl_audit.py": "943075199435dc2ff3819681d743ad6b9b24a70f192c3437d728127876510bc4",
+    "src/evaluation/evaluate.py": "aa79adf0ca4617afffc51f2070b56b2ac44d64ecbf8a3fe2e7610c6c591d6220",
+    "src/evaluation/metrics.py": "193d88648a5b9dfdaaa3aee755a52074ff4f24bc369ce4ca52bfe8c52bbf58e3",
+    "src/evaluation/overhead.py": "d7f2498e76566fed8ef152ee46af2868bdeb4f7d5b79d96f913599eab2b577d7",
+    "src/features/extract_canvas_features.py": "920a68617287b7333683b017c187dafa67109c45e469f75e031772e4644cbf37",
+    "src/instrumentation/monitor.js": "5c25b4eded356f0895fe55498facc5e3caf7a627415ad8938b3951f0d19bbacd",
+    "src/instrumentation/schema.md": "3f3e3f6808a66d829cc1e17fec9409e39a08a7bee620605d373eb965762d9dc8",
+    "src/runner/browser.py": "b96d350a5c3f134ea445fbe1d2b0229cd63640237baa3734acf150cfc4e3967d",
+    "src/runner/controlled_runner.py": "58eff2cbcc39ac5e38c489d5d46900120bced33c984147c0473090d20741e74a",
+    "src/runner/field_runner.py": "cf66263f1ee42e7b34314a383e2ee020deafc0fddc15ff5b0d68a8bc7db5d8bf",
+    "src/runner/local_chromium.py": "c51d45a2727ed933332db599388221062e8ce31fb07eb18d65eac72ee02e6503",
+    "src/runner/pilot.py": "ae7e2dc0a043301d800a01eacf392d15aff50934ecabb494ae4a99525b9a2e91",
+    "src/runner/replay_archive.py": "ad4a359e907765918ba75caee3014685c4ca810a77f1b592586299a141024192",
+    "src/validation/audits.py": "4b9d0333676c387eb3402cb50b58b1ab9847956aa1b87e39ef2785eae0290130",
+    "src/validation/development_fit.py": "23588d5d10af00dc5412a9748aff5cdfac391031491c79d1097c585c496bbf9f",
+    "src/validation/freeze.py": "33f487a75af46304522dfb81b938ce1d09ef320f559574524a1ce89a8043fe03",
+    "src/validation/lofo.py": "c469a6efaa7aa55e39019193871f894dddf428efb382f2d8a5a2e4f168576406"
+  }
+}
