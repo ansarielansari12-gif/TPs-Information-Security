@@ -1,0 +1,50 @@
+{
+  "sealed": {
+    "positive_runs": 30,
+    "missed_runs": 24,
+    "missed_by_family": {
+      "v3_dashArc": 1,
+      "v3_thinText": 1,
+      "v3_colorBlend": 3,
+      "v3_gradientText": 3,
+      "v3_capProbe": 3,
+      "v3_microGrid": 3,
+      "v3_kern": 1,
+      "v3_clipCurve": 3,
+      "v3_softEdge": 3,
+      "v3_tilt": 3
+    },
+    "misses_with_interaction_at_score_boundary": 3
+  },
+  "authored": {
+    "positive_runs": 48,
+    "missed_runs": 46,
+    "missed_by_family": {
+      "font-matrix": 1,
+      "emoji-tiles": 3,
+      "conic-sampler": 3,
+      "stroke-join-lab": 3,
+      "svg-raster": 3,
+      "filter-kernel": 3,
+      "interpolation-array": 3,
+      "blend-pairs": 3,
+      "wide-gamut": 3,
+      "matrix-path": 3,
+      "shadow-patch": 3,
+      "video-frame": 3,
+      "offscreen-bridge": 3,
+      "texture-pipeline": 3,
+      "codec-signature": 3,
+      "alpha-winding": 3
+    },
+    "misses_with_interaction_at_score_boundary": 41
+  },
+  "third_party": {
+    "positive_runs": 18,
+    "missed_runs": 2,
+    "missed_by_family": {
+      "picasso": 2
+    },
+    "misses_with_interaction_at_score_boundary": 2
+  }
+}
